@@ -9,17 +9,17 @@ I enjoy building reliable automation frameworks, improving test coverage, identi
 ### 🛠️ Technical Skills
 
 - **Automation:** Playwright with TypeScript, Selenium WebDriver with Java
-- **API Testing:** Postman, REST Assured
+- **API Testing:** Postman, REST Assured, Playwright API testing with Zod schema validation
 - **Mobile Testing:** Appium with Java
 - **Performance Testing:** Apache JMeter
 - **Testing:** Manual, Functional, Regression, Integration, Smoke, Sanity, End-to-End
 - **Frameworks:** TestNG, Maven, Page Object Model
-- **CI/CD & Tools:** Jenkins, GitHub Actions, Git, JIRA
+- **CI/CD & Tools:** Jenkins, GitHub Actions, Docker, Git, JIRA
 - **Database:** Basic SQL
 
 ### 📂 Featured Projects
 
-- Playwright + TypeScript Automation Framework – Coming soon
+- **[Playwright + TypeScript Automation Framework](https://github.com/rajatautomationlab/playwright-typescript-qa-portfolio)**: UI and API automation with Page Object Model, custom fixtures, Zod schema validation, Docker, and GitHub Actions CI (smoke tests on pull requests, full suite on merge and nightly)
 - Selenium + Java Automation Framework – Coming soon
 - REST Assured API Automation – Coming soon
 - Manual Testing Portfolio – Coming soon
@@ -29,6 +29,7 @@ I enjoy building reliable automation frameworks, improving test coverage, identi
 
 - Building maintainable automation frameworks
 - Improving API and UI automation coverage
+- Running tests in containers and CI pipelines
 - Exploring AI-assisted software testing
 - Learning modern QA engineering practices
 
