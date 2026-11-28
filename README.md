@@ -20,10 +20,13 @@ I enjoy building reliable automation frameworks, improving test coverage, identi
 ### 📂 Featured Projects
 
 - **[Playwright + TypeScript Automation Framework](https://github.com/rajatautomationlab/playwright-typescript-qa-portfolio)**: UI and API automation with Page Object Model, custom fixtures, Zod schema validation, Docker, and GitHub Actions CI (smoke tests on pull requests, full suite on merge and nightly)
-- Selenium + Java Automation Framework – Coming soon
-- REST Assured API Automation – Coming soon
-- Manual Testing Portfolio – Coming soon
-- Appium Mobile Automation – Coming soon
+
+**Planned**
+
+- Selenium + Java Automation Framework: TestNG, Maven, data-driven testing and reporting
+- REST Assured API Automation: CRUD, authentication, schema validation and negative testing
+- Manual Testing Portfolio: test plans, test cases, bug reports and traceability matrix
+- Appium Mobile Automation: Java framework with Android test scenarios
 
 ### 🎯 Current Focus
 
@@ -36,3 +39,4 @@ I enjoy building reliable automation frameworks, improving test coverage, identi
 ### 🤝 Let's Connect
 
 Open to opportunities in QA Engineering, Software Testing and Test Automation.
+- 📧 Email: [rajat.patilrsp@gmail.com)
