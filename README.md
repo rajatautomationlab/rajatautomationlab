@@ -1,4 +1,4 @@
-# Hi, I'm Rajat Patil 👋
+# Hi, I'm Rajat Patil ðŸ‘‹
 
 ### QA Automation Engineer | Senior QA Engineer
 
@@ -6,7 +6,7 @@ I'm a QA professional with nearly 5 years of experience in Software Quality Assu
 
 I enjoy building scalable and maintainable automation frameworks, improving test coverage, identifying defects early and integrating automated testing into CI/CD pipelines to ensure high-quality software delivery.
 
-### 🛠️ Technical Skills
+### ðŸ› ï¸ Technical Skills
 
 - **Web Automation:** Playwright with TypeScript, Selenium WebDriver with Java
 - **API Testing:** Postman, REST Assured, Playwright API Testing
@@ -19,9 +19,9 @@ I enjoy building scalable and maintainable automation frameworks, improving test
 - **CI/CD & Tools:** Jenkins, GitHub Actions, Docker, Git, JIRA
 - **Database:** Basic SQL
 
-### 📂 Featured Projects
+### ðŸ“‚ Featured Projects
 
-#### ✅ [Playwright + TypeScript QA Automation Framework](https://github.com/rajatautomationlab/playwright-typescript-qa-portfolio)
+#### âœ… [Playwright + TypeScript QA Automation Framework](https://github.com/rajatautomationlab/playwright-typescript-qa-portfolio)
 
 - UI and API automation using Playwright and TypeScript
 - Page Object Model, reusable fixtures and environment configuration
@@ -30,7 +30,7 @@ I enjoy building scalable and maintainable automation frameworks, improving test
 - Docker and GitHub Actions CI/CD integration
 - Automated smoke, regression and scheduled test execution
 
-#### ✅ [Selenium + Java + TestNG Automation Framework](https://github.com/rajatautomationlab/selenium-java-testng-qa-portfolio)
+#### âœ… [Selenium + Java + TestNG Automation Framework](https://github.com/rajatautomationlab/selenium-java-testng-qa-portfolio)
 
 - Web automation using Selenium WebDriver, Java, TestNG and Maven
 - Page Object Model and reusable framework components
@@ -39,37 +39,41 @@ I enjoy building scalable and maintainable automation frameworks, improving test
 - GitHub Actions CI/CD integration
 - Structured test documentation and execution instructions
 
-#### 🚧 [REST Assured + Java API Automation Framework](https://github.com/rajatautomationlab/rest-assured-java-api-qa-portfolio)
+#### ✅ [REST Assured + Java API Automation Framework](https://github.com/rajatautomationlab/rest-assured-java-api-qa-portfolio)
 
-**Status: In Progress**
+**Status: Completed**
 
 - REST API automation using REST Assured, Java, TestNG and Maven
-- Authentication and dynamic token management
-- Booking CRUD operations and end-to-end API workflows
-- JSON Schema and API contract validation
-- Negative and authorization testing
+- Authentication, dynamic token management and end-to-end CRUD workflows
+- JSON Schema validation, API contract testing and negative testing
+- Boundary value analysis and data-driven testing using TestNG DataProvider
 - Dynamic test data generation and automated resource cleanup
-- API defect identification, documentation and regression management
+- Allure reporting, structured logging and sanitized HTTP diagnostics
+- Configurable parallel execution and Maven execution profiles
+- Docker-based execution and GitHub Actions CI/CD integration
+- API test strategy, coverage matrix and documented defect management
 
-**Upcoming:** Boundary value analysis, data-driven testing, Allure reporting, parallel execution, Docker and GitHub Actions.
+**Test Coverage:** 26 unique test cases, 32 test invocations, 27 stable test invocations passed and 4 documented API findings.
 
 ### 📋 Planned Projects
 
-- **Manual Testing Portfolio:** Test plans, test cases, bug reports, test execution reports and requirements traceability matrix
-- **Appium Mobile Automation Framework:** Java-based Android automation with reusable framework components
+- **Manual Testing Portfolio:** Test strategy, test plans, test cases, defect reports, execution reports and requirements traceability matrix
+- **Appium Mobile Automation Framework:** Java-based Android automation with reusable framework components, reporting and CI/CD
+- **JMeter Performance Testing Portfolio:** API load testing, performance analysis, parameterization and reporting
 
 ### 🎯 Current Focus
 
-- Building maintainable and scalable test automation frameworks
-- Advanced API automation and contract testing
-- Test data management and independent test execution
+- Building maintainable and scalable QA automation frameworks
+- Developing a comprehensive manual testing portfolio
+- Expanding mobile automation and performance testing capabilities
+- Strengthening framework architecture and technical expertise
 - Containerized testing and CI/CD integration
 - Exploring AI-assisted software testing
 - Learning modern QA and SDET engineering practices
 
-### 🤝 Let's Connect
+### ðŸ¤ Let's Connect
 
 Open to opportunities in QA Engineering, Software Testing, Test Automation and SDET roles.
 
-- 📧 Email: rajat.patilrsp@gmail.com
-- 📍 Location: Pune, Maharashtra, India
+- ðŸ“§ Email: rajat.patilrsp@gmail.com
+- ðŸ“ Location: Pune, Maharashtra, India
