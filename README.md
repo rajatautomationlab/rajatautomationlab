@@ -41,8 +41,6 @@ I enjoy building scalable and maintainable automation frameworks, improving test
 
 #### ✅ [REST Assured + Java API Automation Framework](https://github.com/rajatautomationlab/rest-assured-java-api-qa-portfolio)
 
-**Status: Completed**
-
 - REST API automation using REST Assured, Java, TestNG and Maven
 - Authentication, dynamic token management and end-to-end CRUD workflows
 - JSON Schema validation, API contract testing and negative testing
