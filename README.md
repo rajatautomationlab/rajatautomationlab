@@ -1,4 +1,4 @@
-# Hi, I'm Rajat Patil ðŸ‘‹
+# Hi, I'm Rajat Patil 👋
 
 ### QA Automation Engineer | Senior QA Engineer
 
@@ -6,7 +6,7 @@ I'm a QA professional with nearly 5 years of experience in Software Quality Assu
 
 I enjoy building scalable and maintainable automation frameworks, improving test coverage, identifying defects early and integrating automated testing into CI/CD pipelines to ensure high-quality software delivery.
 
-### ðŸ› ï¸ Technical Skills
+### 🛠️ Technical Skills
 
 - **Web Automation:** Playwright with TypeScript, Selenium WebDriver with Java
 - **API Testing:** Postman, REST Assured, Playwright API Testing
@@ -19,9 +19,9 @@ I enjoy building scalable and maintainable automation frameworks, improving test
 - **CI/CD & Tools:** Jenkins, GitHub Actions, Docker, Git, JIRA
 - **Database:** Basic SQL
 
-### ðŸ“‚ Featured Projects
+### 📂 Featured Projects
 
-#### âœ… [Playwright + TypeScript QA Automation Framework](https://github.com/rajatautomationlab/playwright-typescript-qa-portfolio)
+#### ✅ [Playwright + TypeScript QA Automation Framework](https://github.com/rajatautomationlab/playwright-typescript-qa-portfolio)
 
 - UI and API automation using Playwright and TypeScript
 - Page Object Model, reusable fixtures and environment configuration
@@ -30,7 +30,7 @@ I enjoy building scalable and maintainable automation frameworks, improving test
 - Docker and GitHub Actions CI/CD integration
 - Automated smoke, regression and scheduled test execution
 
-#### âœ… [Selenium + Java + TestNG Automation Framework](https://github.com/rajatautomationlab/selenium-java-testng-qa-portfolio)
+#### ✅ [Selenium + Java + TestNG Automation Framework](https://github.com/rajatautomationlab/selenium-java-testng-qa-portfolio)
 
 - Web automation using Selenium WebDriver, Java, TestNG and Maven
 - Page Object Model and reusable framework components
@@ -71,9 +71,9 @@ I enjoy building scalable and maintainable automation frameworks, improving test
 - Exploring AI-assisted software testing
 - Learning modern QA and SDET engineering practices
 
-### ðŸ¤ Let's Connect
+### 🤝 Let's Connect
 
 Open to opportunities in QA Engineering, Software Testing, Test Automation and SDET roles.
 
-- ðŸ“§ Email: rajat.patilrsp@gmail.com
-- ðŸ“ Location: Pune, Maharashtra, India
+- 📧 Email: rajat.patilrsp@gmail.com
+- 📍 Location: Pune, Maharashtra, India
