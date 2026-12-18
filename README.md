@@ -53,16 +53,26 @@ I enjoy building scalable and maintainable automation frameworks, improving test
 
 **Test Coverage:** 26 unique test cases, 32 test invocations, 27 stable test invocations passed and 4 documented API findings.
 
+#### ✅ [Manual Testing QA Portfolio - OrangeHRM](https://github.com/rajatautomationlab/manual-testing-qa-portfolio)
+
+- End-to-end Software Testing Life Cycle documentation
+- Requirement analysis, risk-based test planning and test strategy
+- 45 test scenarios, 75 detailed test cases and reusable test data
+- Smoke, functional, negative and exploratory testing
+- Defect management, evidence documentation and coverage assessment
+- Requirement Traceability Matrix and final test closure reports
+
+**Test Coverage:** 45/45 candidate requirements mapped, 22/75 test cases executed and passed, and 3 exploratory findings pending triage.
+
 ### 📋 Planned Projects
 
-- **Manual Testing Portfolio:** Test strategy, test plans, test cases, defect reports, execution reports and requirements traceability matrix
 - **Appium Mobile Automation Framework:** Java-based Android automation with reusable framework components, reporting and CI/CD
 - **JMeter Performance Testing Portfolio:** API load testing, performance analysis, parameterization and reporting
 
 ### 🎯 Current Focus
 
 - Building maintainable and scalable QA automation frameworks
-- Developing a comprehensive manual testing portfolio
+- Applying risk-based testing and requirement traceability across QA projects
 - Expanding mobile automation and performance testing capabilities
 - Strengthening framework architecture and technical expertise
 - Containerized testing and CI/CD integration
